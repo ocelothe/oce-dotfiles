@@ -1,0 +1,39 @@
+@-moz-document url-prefix("about:") {
+    body {
+        /*background-color: #0f0f0f !important;
+        color: #f4decd !important;*/
+    }
+
+    * {
+        border-radius: 0px !important;
+    }
+
+#tabbrowser-tabs[orient="vertical"] {
+    --tab-min-width: unset;
+    --tab-inline-padding: calc((var(--tab-collapsed-width) - var(--icon-size)) / 2);
+    /* --tab-padding-block-start: 0px; */
+    --tab-padding-block-end: 2px;
+    }
+@-moz-document url-prefix("about:") {
+        :root,
+        * {
+            --page-nav-button-border-radius: {R} !important;
+            --page-nav-button-border-radius-focused: {R} !important;
+            --input-border-radius: {R} !important;
+            --input-search-border-radius: {R} !important;
+            --urlbar-border-radius: {R} !important;
+            --urlbar-inner-border-radius: {R} !important;
+            --urlbarview-border-radius: {R} !important;
+            --toolbarbutton-border-radius: {R} !important;
+            --content-search-handoff-ui-border-radius: {R} !important;
+            --border-radius-xsmall: {R} !important;
+            --border-radius-small: {R} !important;
+            --border-radius-medium: {R} !important;
+            --border-radius-large: {R} !important;
+            --border-radius-xlarge: {R} !important;
+            --button-border-radius: {R} !important;
+            --popup-border-radius: {R} !important;
+            --panel-border-radius: {R} !important;
+            --panel-menuitem-border-radius: {R} !important;
+        }
+    }

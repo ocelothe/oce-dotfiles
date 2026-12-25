@@ -81,3 +81,90 @@ display: none !important;
 {
     visibility: collapse;
 }
+@import "rewaitaChrome.css";
+/* Nova design tokens most rounded elements are built from.
+ *--border-radius-circle is left alone so avatars and dots stay round. */
+:root {
+    --border-radius-xsmall: {R} !important;
+    --border-radius-small: {R} !important;
+    --border-radius-medium: {R} !important;
+    --border-radius-large: {R} !important;
+    --border-radius-xlarge: {R} !important;
+    --popup-border-radius: {R} !important;
+    --panel-menuitem-border-radius: {R} !important;
+    --button-border-radius: {R} !important;
+    --tooltip-border-radius: {R} !important;
+    --tab-border-radius: {R} !important;
+    --toolbarbutton-border-radius: {R} !important;
+    --urlbar-border-radius: {R} !important;
+    --panel-border-radius: {R} !important;
+    --arrowpanel-border-radius: {R} !important;
+    --arrowpanel-menuitem-border-radius: {R} !important;
+}
+
+/* Tabs */
+.tab-background {
+    border-radius: {R} !important;
+}
+
+/* URL bar, search bar and suggestion list */
+#urlbar,
+#urlbar *,
+#urlbar-container,
+#searchbar,
+#searchbar *,
+.urlbarView,
+.urlbarView-row,
+.urlbarView-row-inner {
+    border-radius: {R} !important;
+}
+
+/* Hamburger menu and other panels */
+panel,
+panel::part(content),
+.panel-arrowcontent,
+panelview,
+.panel-subview-body,
+.subviewbutton,
+.toolbaritem-combined-buttons > * {
+    border-radius: {R} !important;
+}
+
+/* Bookmark folders and context menus */
+menupopup,
+menupopup::part(content),
+menupopup::part(arrowscrollbox),
+menu,
+menuitem {
+    border-radius: {R} !important;
+}
+
+/* Buttons on the bookmarks toolbar */
+#PersonalToolbar toolbarbutton {
+border-radius: {R} !important;
+}
+
+/* Autofill popup for email, addresses and logins ("Manage addresses").
+ * The popup sets its own radius, and its rows round themselves inside a
+ * shadow root that only custom properties can reach. */
+#PopupAutoComplete {
+--panel-border-radius: {R} !important;
+--popup-border-radius: {R} !important;
+}
+
+#PopupAutoComplete autocomplete-row-item {
+--row-item-border-radius: {R} !important;
+--button-border-radius: {R} !important;
+--border-radius-xsmall: {R} !important;
+--border-radius-small: {R} !important;
+--border-radius-medium: {R} !important;
+--border-radius-large: {R} !important;
+border-radius: {R} !important;
+}
+
+/* Tooltips and form validation hints */
+tooltip,
+#invalid-form-popup {
+border-radius: {R} !important;
+}
+
